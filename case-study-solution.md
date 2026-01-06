@@ -473,10 +473,4 @@ if __name__ == "__main__":
 
 ---
 
-## Questions I'd Bring to the Live Session:
-
-1. The original Product model has warehouse_id - is this intentional or should products not be tied to a specific warehouse?
-2. How should bundles affect inventory when sold?
-3. What's the expected scale? Number of products, warehouses, transactions per day?
-4. Should the low-stock API support filtering by warehouse?
-5. Do we need real-time alerts (websockets) or is polling this endpoint enough?
+This concludes my solution for the StockFlow case study. Thank you for the opportunity!
